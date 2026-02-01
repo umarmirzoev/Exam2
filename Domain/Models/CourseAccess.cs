@@ -1,0 +1,10 @@
+public class CourseAccess : BaseEntity
+{
+    public int UserId { get; set; }
+    public User User { get; set; } = null!;
+
+    public int CourseId { get; set; }
+    public Course Course { get; set; } = null!;    public DateTime GrantedAt {get;set;}
+    public DateTime RevokedAt {get;set;}
+    public Boolean IsActive {get;set;}
+}
